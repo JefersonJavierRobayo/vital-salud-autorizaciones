@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.vitalsalud.VitalSaludAutorizacionesApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.48 s -- in com.vitalsalud.VitalSaludAutorizacionesApplicationTests
